@@ -7,7 +7,3 @@ Este sistema foi desenvolvido pela **Troppo** para automatizar o registro de cli
 * Cadastro de **Pessoa Jurídica (PJ)**.
 * Cálculo automatizado de impostos.
 * Armazenamento de registros em arquivo texto (`cadastros.txt`).
-
-## Tecnologias Utilizadas
-* **C# / .NET** (Lógica e POO)
-* **Markdown** (Documentação/Apresentação)
